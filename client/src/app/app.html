@@ -1,0 +1,13 @@
+<div class="card bg-base-100 w-1/2 mx-auto p-10 mt-10 shadow-xl">
+  <h3 class="text-3xl text-red-500">{{ title() }}</h3>
+  <ul class="list">
+    @for (item of members(); track $index) {
+      <li class="list-row items-center">
+        <img class="size-12 rounded-box" src="/user.svg" alt="User avatar" />
+        <div>{{ item.id }}-{{ item.displayName }}</div>
+      </li>
+    }
+  </ul>
+</div>
+
+<button class="btn btn-primary font-stretch-200%">Primary</button>
